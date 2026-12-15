@@ -63,7 +63,7 @@ Every PR must:
 
 1. **Peer approval:** at least one teammate who didn't write the code reviews and approves. Usually the Scrum Master, since they merge; the designer can review UI changes.
 2. **QA sign-off:** the QA Lead tests the PR against the test plan and approves it with a comment starting with `QA: Approved` and the devices tested. If it fails, QA requests changes and opens bug issues. For PRs made by the QA Lead, two other teammates approve.
-3. **Merging:** the **Scrum Master** merges once both approvals are in, using **Create a merge commit**. The branch is deleted after merging.
+3. **Merging:** the **Scrum Master** merges once both approvals are in, using **Create a merge commit**. After merging, delete the temporary working branch (e.g. `feat/...`, `docs/...`). `develop` and `main` are never deleted.
 4. **Release to `main`:** before each Sprint Review (Friday), the Scrum Master opens a PR from `develop` to `main`. QA does a final smoke test on `develop`, then the Scrum Master merges it and the site is deployed.
 
 Branch protection on `main` and `develop` requires 2 approvals (peer + QA) and blocks direct pushes.
