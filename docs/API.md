@@ -1,8 +1,7 @@
 ## API findings
 
 **Endpoint:** `GET https://v2.api.noroff.dev/recipe-book/recipes`
-`/recipes` returns an error – do not use it.
-Single recipe: `GET /recipe-book/recipes/<id>`
+Single recipe: `GET https://v2.api.noroff.dev/recipe-book/recipes/<id>`
 Docs: https://docs.noroff.dev/docs/v2/recipe-book/recipes
 
 **Response:** `{ data: [...], meta: {...} }` – 58 recipes, all on one page (no pagination needed for now).
