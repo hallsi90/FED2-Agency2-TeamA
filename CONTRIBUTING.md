@@ -1,4 +1,4 @@
-# Contributing – Team B
+# Contributing – Team A
 
 How we branch, commit, review and merge. Agreed by the team in a poll on 14 December 2026. If something doesn't work for us, propose a change in a PR.
 
